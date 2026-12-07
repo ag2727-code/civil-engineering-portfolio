@@ -13,6 +13,9 @@ name                     : Angela Grijalva
 # what search engines and messaging apps show when someone shares your link.
 description              : "Cornell University Engineering Student | Civil Engineering"
 
+url: "https://ag2727-code.github.io"
+baseurl: "/civil-engineering-portfolio"
+
 # Theme and Style
 theme: jekyll-theme-minimal
 color_scheme: desert # light/default, dark, aqua, or desert
