@@ -116,22 +116,6 @@ June 2023 – June 2024
 - Softball
 - Badminton
 
-### College
-- N/A
-
-## Community Service
-
-- FIRST LEGO League — January 2024
-- Homeless Project — April 2024
-- Tree Planting Project — April 2024
-- New Student Orientation — April 2024
-- AMOS Playground Cleanup — June 2024
-- Summer Bridge — August 2024
-- Open House Orientation — August 2024
-- Academy of Natural Sciences Family Day — April 2022
-- Women in Natural Sciences Overview — March 2022
-- Dornsife Community Easter Egg Hunt
-
 ---
 
 ## Professional Interests
